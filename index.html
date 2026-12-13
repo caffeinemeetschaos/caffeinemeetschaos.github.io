@@ -40,6 +40,12 @@
 @media (prefers-reduced-motion:reduce){.panel:target h2{animation:none;}}
 .tile-crop{display:block;position:relative;width:100%;aspect-ratio:1;overflow:hidden;background:#FFF6FA;}
 .tile .tile-crop img{position:absolute;left:-2.871%;top:-4.785%;width:105.742%;max-width:none;height:auto;aspect-ratio:auto;object-fit:fill;}
+.social-drop{text-align:center;margin:0 0 12px;}
+.social-drop summary{list-style:none;display:inline-block;cursor:pointer;padding:11px 24px;border-radius:100px;background:var(--pink-hot);color:#fff;font-family:'Baloo 2',cursive;font-weight:700;font-size:1rem;box-shadow:0 6px 14px rgba(235,62,133,0.35);}
+.social-drop summary::-webkit-details-marker{display:none;}
+.social-drop summary::after{content:" ▾";}
+.social-drop[open] summary::after{content:" ▴";}
+.social-drop .socials{margin-top:12px;}
 </style>
 </head>
 <body>
@@ -54,10 +60,15 @@
     </h1>
     <p class="tagline">Real Tasks. Real People. Real Money.</p>
     <p class="bio">I'm Jamie! These are the apps I actually use to get paid for the everyday stuff I'm already doing around the house - cleaning, cooking, laundry and more. No fake promises, just real ways to bring in extra money from home.</p>
+    <details class="social-drop">
+      <summary>Follow Me on Social Media 💗</summary>
+      <div class="socials">
+        <a href="https://www.tiktok.com/@caffeinemeetschaos?_r=1&amp;_t=ZP-99qR03rriyU" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://www.instagram.com/caffeine_meets_chaos?stkn=MXc3enUzNHdwbm5ydw%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/share/1BcseJ6fXD/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </details>
     <div class="socials">
-      <a href="https://www.tiktok.com/@caffeinemeetschaos?_r=1&amp;_t=ZP-99qR03rriyU" target="_blank" rel="noopener">TikTok</a>
-      <a href="https://www.instagram.com/caffeine_meets_chaos?stkn=MXc3enUzNHdwbm5ydw%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://www.facebook.com/share/1BcseJ6fXD/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook</a>
       <a href="https://drive.google.com/file/d/1m8eXPAhgCKdhlzbxyOL5qvwyhaSzq4vn/view?usp=sharing" target="_blank" rel="noopener" class="meta-link">AI Training FAQ 📄</a>
       <a href="#taxes" class="meta-link">Taxes Info</a>
       <a href="#disclosure" class="meta-link">Affiliate Disclosure</a>
